@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard de Alumnos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div id="dashboard" class="container">
+        <h1>Reporte de Calificaciones</h1>
+        
+        <div class="stats-cards">
+            <div class="card">
+                <h3>Promedio General</h3>
+                <p id="promedio-val">-</p>
+            </div>
+            <div class="card">
+                <h3>Mejor Alumno</h3>
+                <p id="mejor-val">-</p>
+            </div>
+            <div class="card">
+                <h3>Peor Alumno</h3>
+                <p id="peor-val">-</p>
+            </div>
+        </div>
+
+        <section class="main-content">
+            <div class="list-container">
+                <h3>Lista de Alumnos</h3>
+                <ul id="lista-alumnos"></ul>
+            </div>
+
+            <div class="chart-container">
+                <h3>Visualización de Notas</h3>
+                <div id="grafico" class="grafico-barras">
+                    </div>
+            </div>
+        </section>
+    </div>
+
+    <div class="controls">
+        <button onclick="generarPDF()" id="btn-pdf">Exportar Dashboard a PDF</button>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
